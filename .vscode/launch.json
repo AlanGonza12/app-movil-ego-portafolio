@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EGO App (Con SMTP)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define=SMTP_HOST=tu_servidor_smtp.com",
+        "--dart-define=SMTP_PORT=465",
+        "--dart-define=SMTP_USERNAME=tu_correo@ego.cl",
+        "--dart-define=SMTP_PASSWORD=tu_contraseña",
+        "--dart-define=SMTP_FROM_EMAIL=notificaciones@ego.cl",
+        "--dart-define=SMTP_FROM_NAME=Logística EGO",
+        "--dart-define=SMTP_USE_SSL=true",
+        "--dart-define=SMTP_USE_STARTTLS=false"
+      ]
+    }
+  ]
+}
