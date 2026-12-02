@@ -8,7 +8,7 @@ y se **sincroniza con la nube** (Firebase) cuando hay conexión.
 
 > **Contexto académico y equipo colaborador**
 > - **Institución:** Universidad Autónoma de Chile — Asignatura *Desarrollo de Aplicaciones Móviles*
-> - **Modalidad:** Trabajo grupal colaborativo desarrollado por un **equipo de 6 integrantes** (publicado en este portafolio como uno de los miembros del equipo colaborador, junto a 5 compañeros de grupo).
+> - **Modalidad:** Trabajo grupal colaborativo desarrollado por un **equipo de 5 integrantes** (publicado en este portafolio como uno de los miembros del equipo colaborador, junto a 4 compañeros de grupo).
 > - **Nota sobre este repositorio:** Esta es una versión pública de portafolio con la configuración de Firebase reemplazada por valores de ejemplo (`placeholders`) para proteger y no interferir con la instancia original del proyecto. Se publica únicamente con fines de exhibición de portafolio (sin licencia de código abierto).
 
 ---
